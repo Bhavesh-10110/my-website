@@ -16,3 +16,16 @@
   border-color: #007bff;
   box-shadow: 0 0 0 0.2rem rgba(0,123,255,0.25);
 }
+/* Custom Navbar Color */
+.navbar {
+  background-color: #343a40 !important; /* Dark gray */
+}
+
+.navbar .nav-link,
+.navbar .navbar-brand {
+  color: white !important;
+}
+
+.navbar .nav-link:hover {
+  color: #ff9800 !important; /* Orange on hover */
+}
