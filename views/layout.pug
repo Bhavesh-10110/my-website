@@ -1,0 +1,41 @@
+doctype html
+html(lang='en')
+  head
+    meta(charset='UTF-8')
+    meta(name='viewport', content='width=device-width, initial-scale=1.0')
+    title= title
+    // Local Bootstrap CSS
+    link(href='/bootstrap/css/bootstrap.min.css', rel='stylesheet')
+    // Custom CSS (minimal)
+    link(rel='stylesheet', href='/css/style.css')
+  body
+    nav.navbar.navbar-expand-lg.navbar-dark.bg-dark
+      .container
+        a.navbar-brand(href='/') Portfolio
+        button.navbar-toggler(type='button', data-bs-toggle='collapse', data-bs-target='#navbarNav')
+          span.navbar-toggler-icon
+        .collapse.navbar-collapse#navbarNav
+          ul.navbar-nav.ms-auto
+            li.nav-item
+              a.nav-link(href='/') Home
+            li.nav-item
+              a.nav-link(href='/about') About
+            li.nav-item
+              a.nav-link(href='/projects') Projects
+            li.nav-item
+              a.nav-link(href='/resume') Resume
+            li.nav-item
+              a.nav-link(href='/blog') Blog
+            li.nav-item
+              a.nav-link(href='/contact') Contact
+            li.nav-item
+              a.nav-link(href='/admin') Admin
+
+    main.container.mt-4
+      block content
+
+    footer.bg-dark.text-light.text-center.py-3.mt-5
+      p &copy; 2025 Personal Portfolio. All rights reserved.
+
+    // Local Bootstrap JS
+    script(src='/bootstrap/js/bootstrap.bundle.min.js')

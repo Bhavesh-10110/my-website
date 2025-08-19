@@ -1,0 +1,31 @@
+extends layout
+
+block content
+  .hero-section.text-center.py-5.mb-5
+    .container
+      h1.display-4= heading
+      p.lead= message
+      a.btn.btn-primary.btn-lg(href='/projects') View My Work
+
+  .container
+    .row
+      .col-md-4
+        .card.mb-3
+          .card-body
+            h5.card-title About Me
+            p.card-text Learn more about my background and skills.
+            a.btn.btn-outline-primary(href='/about') Read More
+      
+      .col-md-4
+        .card.mb-3
+          .card-body
+            h5.card-title My Projects
+            p.card-text Check out my latest projects and work.
+            a.btn.btn-outline-primary(href='/projects') View Projects
+      
+      .col-md-4
+        .card.mb-3
+          .card-body
+            h5.card-title Contact Me
+            p.card-text Get in touch for collaboration opportunities.
+            a.btn.btn-outline-primary(href='/contact') Contact

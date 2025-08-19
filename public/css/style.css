@@ -1,0 +1,18 @@
+/* Minimal custom styles - mostly using Bootstrap classes */
+
+/* Simple hero background */
+.hero-section {
+  background: #007bff;
+  color: white;
+}
+
+/* Simple card hover effect */
+.card:hover {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Basic form focus */
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 0 0.2rem rgba(0,123,255,0.25);
+}
